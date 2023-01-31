@@ -11,9 +11,10 @@ Here is my text
 | Task | gftyftyftft65776 |
 | Reference | hgyfgfgk "gg7787" |
 
+![]([an abstract image. ](https://github.com/sansmiles/techno-writer/blob/main/Picture4.jpg))
+
 ## HEADING 2
 
-![an image of oranges. ](https://github.com/sansmiles/techno-writer/blob/main/ORANGES.mp4)
 
 ### HEADING 3
 
