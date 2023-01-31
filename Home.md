@@ -11,7 +11,7 @@ Here is my text
 | Task | gftyftyftft65776 |
 | Reference | hgyfgfgk "gg7787" |
 
-![]([an abstract image. ](https://github.com/sansmiles/techno-writer/blob/main/Picture4.jpg))
+![](https://github.com/sansmiles/techno-writer/blob/main/Picture4.jpg)
 
 ## HEADING 2
 
